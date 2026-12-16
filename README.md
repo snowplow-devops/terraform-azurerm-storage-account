@@ -8,7 +8,7 @@ A Terraform module for a storage account with zone redundancy.
 
 ```hcl
 module "storage_account" {
-  source "snowplow-devops/storage-account/azurerm"
+  source = "snowplow-devops/storage-account/azurerm"
 
   name                = local.name
   resource_group_name = local.resource_group_name
